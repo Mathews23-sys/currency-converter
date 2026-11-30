@@ -92,3 +92,21 @@ body {
     color: #c6f432;
   font-weight: 600;
 }
+@media (max-width: 640px) {
+  .hero {
+    margin-top: 32px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .card button {
+    justify-self: stretch;
+  }
+}
