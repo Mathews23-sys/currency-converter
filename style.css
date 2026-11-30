@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: white;
+  background: radial-gradient(circle at 70% 20%, #136b5a, #0b4a3e 45%, #08352d);
+  padding: 24px 16px;
+}
+.hero {
+    text-align: center;
+    margin-top: 56px;
+}
+.hero h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+}
+.hero  p {
+  margin-top: 14px;
+  color: #bfe0d6;
+}
+.card {
+  max-width: 760px;
+  margin: 40px auto 0;
+  background: #0a3f35;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.card h2 {
+  grid-column: 1 / -1;
+  font-size: 1rem;
+}
+
+.field {
+  background: white;
+  color: #111;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.field label {
+  width: 100%;
+  font-size: 0.7rem;
+  color: #777;
+}
+
+.field input,
+.field select {
+  border: none;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  color: #111;
+}
+
+.field input {
+  flex: 1;
+  min-width: 0;
+}
+
+.card button {
+  grid-column: 1 / -1;
+  justify-self: end;
+  background: #c6f432;
+  color: #0b2e27;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+#status {
+  grid-column: 1 / -1;
+  font-size: 0.75rem;
+  color: #9fcfc2;
+}
+.hero .slogan {
+    color: #c6f432;
+  font-weight: 600;
+}
